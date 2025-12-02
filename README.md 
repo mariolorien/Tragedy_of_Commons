@@ -1,0 +1,92 @@
+# Tragedy of the Commons — Interactive Simulation
+
+This project is a simple agent-based simulation designed to **illustrate the economic logic behind the Tragedy of the Commons**, using a graphical interface (Tkinter) and a minimal behavioural model of resource extraction.
+
+The simulation is intended as a **pedagogical tool** for students or researchers learning:
+- basic resource-economics concepts,
+- agent-based modelling,
+- ODD-style model design,
+- and how individual incentives can lead to collective depletion of a shared resource.
+
+---
+
+## 🎯 Purpose of the Simulation
+
+The model represents a **common-pool resource**:  
+A lake with a population of fish that reproduce every cycle.
+
+Multiple fishermen extract fish.  
+Each fisherman has:
+- a fixed **catch rate** (fish per cycle),
+- no regulation,
+- no cost of fishing,
+- and no coordination with others.
+
+If the **total extraction exceeds reproduction**, the lake's stock falls and can eventually collapse.  
+If extraction equals reproduction, the stock stabilises.  
+If extraction is lower, the stock grows until capacity is reached.
+
+The GUI lets the user experiment with different:
+- numbers of fishermen,  
+- extraction rates,  
+- reproduction parameters,  
+- and initial stock levels.
+
+This makes the simulation an effective teaching tool for the core message:
+
+> **Individually rational behaviour can lead to collectively irrational outcomes.**
+
+---
+
+## 🧑‍🏫 Pedagogical Objectives
+
+The simulation helps demonstrate:
+
+### 1. **Open-access overuse**
+When a resource is free and unregulated, individuals increase extraction until the resource is depleted, even if this harms everyone in the long run.
+
+### 2. **Sustainability thresholds**
+There exists a “maximum sustainable extraction rate” equal to the biological reproduction rate.  
+The GUI displays this so users can compare sustainable vs actual extraction.
+
+### 3. **Impact of agent numbers**
+Increasing the number of fishermen, even with small individual catch rates, often pushes total extraction above the sustainable level.
+
+### 4. **Role of institutional solutions**
+Although not implemented in this version, users can think about:
+- quotas,  
+- fishing permits,  
+- pricing mechanisms,  
+- or cooperative agreements  
+as potential remedies.
+
+This makes the simulation ideal for introductory teaching in:
+- microeconomics,  
+- environmental economics,  
+- natural-resource management,  
+- public-goods theory,  
+- and behavioural modelling.
+
+---
+
+## 🐟 How It Works (Model Overview)
+
+At each simulation cycle:
+
+1. **Fish reproduce** at a fixed rate.  
+2. **Fishermen extract** fish according to their catch rate.  
+3. The lake updates its **stock level**.  
+4. The GUI renders the new number of fish on a canvas.  
+5. The simulation halts if:
+   - the lake is **depleted**,  
+   - the lake reaches **capacity**, or  
+   - the stock remains **constant** long enough to be considered stable.
+
+Fish are displayed as coloured symbols on the lake.  
+Cycles run continuously until a stopping condition is reached.
+
+---
+
+## 🧱 Code Structure
+
+
