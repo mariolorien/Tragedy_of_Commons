@@ -1,0 +1,9 @@
+name: tragedy-commons-env
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - tk       # Tk support for the GUI (tkinter)
+  - pip
+
+

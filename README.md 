@@ -10,7 +10,7 @@ The simulation is intended as a **pedagogical tool** for students or researchers
 
 ---
 
-## 🎯 Purpose of the Simulation
+## Purpose of the Simulation
 
 The model represents a **common-pool resource**:  
 A lake with a population of fish that reproduce every cycle.
@@ -38,7 +38,7 @@ This makes the simulation an effective teaching tool for the core message:
 
 ---
 
-## 🧑‍🏫 Pedagogical Objectives
+##  Pedagogical Objectives
 
 The simulation helps demonstrate:
 
@@ -69,7 +69,7 @@ This makes the simulation ideal for introductory teaching in:
 
 ---
 
-## 🐟 How It Works (Model Overview)
+## Model Overview
 
 At each simulation cycle:
 
@@ -87,6 +87,14 @@ Cycles run continuously until a stopping condition is reached.
 
 ---
 
-## 🧱 Code Structure
+## Instructions to create and use the environment with conda 
+
+conda env create -f environment.yml 
+conda activate tragedy-commons-env 
+
+## Running the simulation 
+
+python gui.py 
+
 
 
